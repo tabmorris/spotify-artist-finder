@@ -1,3 +1,6 @@
+.env
+PASSDOWN.md
+
 # Python
 __pycache__/
 *.py[cod]
@@ -19,4 +22,3 @@ frontend/.env
 .DS_Store
 .idea/
 .vscode/
-

@@ -66,6 +66,7 @@ h2 {
 }
 
 .search-panel,
+.artist-panel,
 .status-panel {
   border: 1px solid #d9ded6;
   border-radius: 8px;
@@ -110,6 +111,77 @@ button:hover {
   background: #18a84b;
 }
 
+button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.form-message {
+  margin: 12px 0 0;
+}
+
+.artist-panel {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 20px;
+  margin-bottom: 16px;
+}
+
+.artist-image {
+  width: 160px;
+  aspect-ratio: 1;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.artist-details {
+  min-width: 0;
+}
+
+.artist-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.artist-heading h2 {
+  margin-bottom: 0;
+}
+
+.artist-heading span {
+  color: #4e5a52;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.genre-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.genre-list span {
+  border: 1px solid #cbd2c8;
+  border-radius: 999px;
+  background: #f2f5ef;
+  padding: 6px 10px;
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+
+.genre-list p {
+  margin-bottom: 0;
+  color: #4e5a52;
+}
+
+a {
+  color: #0f7a3d;
+  font-weight: 800;
+}
+
 .status-panel p:last-child {
   margin-bottom: 0;
 }
@@ -130,5 +202,17 @@ button:hover {
   button {
     width: 100%;
   }
-}
 
+  .artist-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .artist-image {
+    width: 100%;
+    max-width: 240px;
+  }
+
+  .artist-heading {
+    display: block;
+  }
+}
